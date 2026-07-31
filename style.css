@@ -1,0 +1,86 @@
+/*
+  Minimal CSS on purpose.
+  This activity is about JavaScript, not design.
+  Do NOT spend your time here — spend it in script.js.
+*/
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 700px;
+  margin: 24px auto;
+  padding: 0 16px;
+  color: #222;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+}
+
+main {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+section {
+  flex: 1;
+  min-width: 260px;
+}
+
+/* These classes are added by JavaScript, not written by hand in HTML. */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.card button {
+  cursor: pointer;
+  padding: 6px 10px;
+  margin-top: 6px;
+  color: #15af07;
+  border: 1px solid #15af07;
+  
+}
+
+#cart li {
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* The small "x" button that removes an item from the cart */
+.remove-btn {
+  cursor: pointer;
+  padding: 2px 8px;
+  border: 1px solid #c0392b;
+  background: #fff;
+  color: #c0392b;
+  border-radius: 4px;
+}
+
+#total {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+#purchase-btn {
+  cursor: pointer;
+  padding: 8px 14px;
+  margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  color: #15af07;
+  border: 1px solid #15af07;
+
+}
