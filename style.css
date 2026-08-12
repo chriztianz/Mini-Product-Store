@@ -1,8 +1,4 @@
-/*
-  Minimal CSS on purpose.
-  This activity is about JavaScript, not design.
-  Do NOT spend your time here — spend it in script.js.
-*/
+
 
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -28,7 +24,7 @@ section {
   min-width: 260px;
 }
 
-/* These classes are added by JavaScript, not written by hand in HTML. */
+
 .card {
   border: 1px solid #ccc;
   border-radius: 8px;
@@ -42,7 +38,6 @@ section {
   margin-bottom: 10px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
 }
-
 .card button {
   cursor: pointer;
   padding: 6px 10px;
@@ -51,7 +46,6 @@ section {
   border: 1px solid #15af07;
   
 }
-
 #cart li {
   margin-bottom: 4px;
   display: flex;
@@ -59,8 +53,6 @@ section {
   justify-content: space-between;
   gap: 8px;
 }
-
-/* The small "x" button that removes an item from the cart */
 .remove-btn {
   cursor: pointer;
   padding: 2px 8px;
